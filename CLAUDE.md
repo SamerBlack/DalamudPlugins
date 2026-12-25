@@ -1,4 +1,6 @@
-# One install link for all plugins
+# Install link
+
+Only Tabletop Chess is listed, because the user wants it that way. Raid Tools and Timeline Reminders are installed from the `repo.json` in their own repositories.
 
 `repo.json` is made by `update.mjs` from the `repo.json` of each project in `plugins.json`. Never edit it by hand. The plugins themselves live in their own repositories, next to this folder.
 
