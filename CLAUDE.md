@@ -1,0 +1,12 @@
+# One install link for all plugins
+
+`repo.json` is made by `update.mjs` from the `repo.json` of each project in `plugins.json`. Never edit it by hand. The plugins themselves live in their own repositories, next to this folder.
+
+## After a plugin's release is pushed
+1. `node update.mjs`
+2. Commit and push to `master`. Until then, people with this link don't get the update.
+
+## A new plugin
+Its own public repository needs `repo.json` and `dist/latest.zip` on `master`, as in `../RaidToolsFFXIV`. Add the repository's name to `plugins.json` and a line to `README.md`, then do the steps above.
+
+Don't push unless the user says so.
