@@ -25,9 +25,9 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "LastUpdate": 1797902112,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SamerBlack/RaidToolsFFXIV/master/dist/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SamerBlack/RaidToolsFFXIV/master/dist/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/SamerBlack/RaidToolsFFXIV/master/dist/latest.zip"
+    "DownloadLinkInstall": "https://github.com/SamerBlack/RaidToolsFFXIV/releases/download/v0.1.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/SamerBlack/RaidToolsFFXIV/releases/download/v0.1.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/SamerBlack/RaidToolsFFXIV/releases/download/v0.1.0.1/latest.zip"
   },
   {
     "Author": "samer",
@@ -54,9 +54,9 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "LastUpdate": 1796078159,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SamerBlack/TimelineRemindersFFXIV/master/dist/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SamerBlack/TimelineRemindersFFXIV/master/dist/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/SamerBlack/TimelineRemindersFFXIV/master/dist/latest.zip"
+    "DownloadLinkInstall": "https://github.com/SamerBlack/TimelineRemindersFFXIV/releases/download/v0.2.5.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/SamerBlack/TimelineRemindersFFXIV/releases/download/v0.2.5.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/SamerBlack/TimelineRemindersFFXIV/releases/download/v0.2.5.0/latest.zip"
   },
   {
     "Author": "samer",
