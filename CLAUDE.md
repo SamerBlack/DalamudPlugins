@@ -7,6 +7,6 @@
 2. Commit and push to `master`. Until then, people with this link don't get the update.
 
 ## A new plugin
-Its own public repository needs `repo.json` and `dist/latest.zip` on `master`, as in `../RaidToolsFFXIV`. Add the repository's name to `plugins.json` and a line to `README.md`, then do the steps above.
+Its own public repository needs `repo.json` on `master` and the zip on its GitHub Releases page, as in `../TabletopChessFFXIV`. Add the repository's name to `plugins.json` and a line to `README.md`, then do the steps above.
 
 Don't push unless the user says so.

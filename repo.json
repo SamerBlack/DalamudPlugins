@@ -81,8 +81,8 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "LastUpdate": 1798168334,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SamerBlack/TabletopChessFFXIV/master/dist/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SamerBlack/TabletopChessFFXIV/master/dist/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/SamerBlack/TabletopChessFFXIV/master/dist/latest.zip"
+    "DownloadLinkInstall": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.0.0/latest.zip"
   }
 ]
