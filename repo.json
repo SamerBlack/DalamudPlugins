@@ -3,8 +3,8 @@
     "Author": "samer",
     "Name": "Tabletop Chess",
     "InternalName": "TabletopChess",
-    "AssemblyVersion": "0.1.1.0",
-    "TestingAssemblyVersion": "0.1.1.0",
+    "AssemblyVersion": "0.1.1.1",
+    "TestingAssemblyVersion": "0.1.1.1",
     "Punchline": "Sit down and play chess with a friend while others watch.",
     "Description": "Type /chess",
     "ApplicableVersion": "any",
@@ -21,9 +21,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": 1798231369,
-    "DownloadLinkInstall": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.1.0/latest.zip"
+    "LastUpdate": 1798231545,
+    "DownloadLinkInstall": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.1.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.1.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/SamerBlack/TabletopChessFFXIV/releases/download/v0.1.1.1/latest.zip"
   }
 ]
