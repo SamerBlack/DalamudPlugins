@@ -11,3 +11,4 @@ If you added a separate link for one of these plugins before, it keeps working. 
 
 * [Raid Tools](https://github.com/SamerBlack/RaidToolsFFXIV): a raid note your whole static sees live, and a ready check that shows food.
 * [Timeline Reminders](https://github.com/SamerBlack/TimelineRemindersFFXIV): plan your mitigation on a timeline and get reminded when to press it.
+* [Tabletop Chess](https://github.com/SamerBlack/TabletopChessFFXIV): sit down and play chess with a friend while others watch.

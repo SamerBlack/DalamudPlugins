@@ -57,5 +57,32 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/SamerBlack/TimelineRemindersFFXIV/master/dist/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/SamerBlack/TimelineRemindersFFXIV/master/dist/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/SamerBlack/TimelineRemindersFFXIV/master/dist/latest.zip"
+  },
+  {
+    "Author": "samer",
+    "Name": "Tabletop Chess",
+    "InternalName": "TabletopChess",
+    "AssemblyVersion": "0.1.0.0",
+    "TestingAssemblyVersion": "0.1.0.0",
+    "Punchline": "Sit down and play chess with a friend while others watch.",
+    "Description": "Type /chess",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/SamerBlack/TabletopChessFFXIV",
+    "IconUrl": "https://raw.githubusercontent.com/SamerBlack/TabletopChessFFXIV/master/TabletopChess/images/icon.png",
+    "Tags": [
+      "chess",
+      "game",
+      "social",
+      "roleplay"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": true,
+    "LastUpdate": 1798168334,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SamerBlack/TabletopChessFFXIV/master/dist/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SamerBlack/TabletopChessFFXIV/master/dist/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/SamerBlack/TabletopChessFFXIV/master/dist/latest.zip"
   }
 ]
